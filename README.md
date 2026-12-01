@@ -10,12 +10,12 @@ Cardapio e gerenciamento de produtos para uma hamburgueria.
 
 ## Prompts utilizados e contribuicao da IA
 
-1. "Veja se o site ja feito se encaixa em todos os requisitos no PDF e faca um passo a passo para publicar o frontend e o backend."
-   - A IA comparou o site inicial com os requisitos e identificou que faltavam React, backend e banco de dados.
-2. "Faca isso para mim."
-   - A IA transformou o site em uma aplicacao React e implementou uma API Express conectada ao MongoDB, com login e gerenciamento de produtos.
-3. "Publique no GitHub para mim."
-   - A IA preparou o repositorio e publicou o codigo no GitHub.
+1. "Analise os arquivos deste projeto e compare as funcionalidades e tecnologias existentes com cada requisito do projeto pratico. Organize o resultado em uma lista de itens atendidos, parciais e pendentes, citando os arquivos relevantes."
+   - A IA identificou que a versao inicial usava JavaScript puro e armazenamento local, sem frontend React, API ou banco de dados.
+2. "Evolua este cardapio de hamburgueria para React com Vite e uma API Node.js/Express conectada ao MongoDB. Implemente cadastro e login com senha protegida por hash e token JWT; proteja as rotas de produtos e permita que cada usuario liste, cadastre e exclua somente os proprios produtos. Valide os dados e mantenha o tema visual existente."
+   - A IA estruturou o frontend e o backend e implementou autenticacao, validacao e persistencia de produtos por usuario.
+3. "Prepare este projeto para deploy com frontend na Vercel e backend na Railway. Use variaveis de ambiente para a URL da API e os segredos do servidor, configure CORS para o dominio do frontend, use a porta definida pelo ambiente e inclua o rewrite necessario para as rotas do React. Documente os passos sem incluir credenciais no repositorio."
+   - A IA adicionou exemplos seguros de configuracao, o rewrite da Vercel e orientacoes de deploy sem expor segredos.
 
 ## Problema resolvido com ajuda da IA
 
