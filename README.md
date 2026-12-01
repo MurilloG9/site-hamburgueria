@@ -1,8 +1,10 @@
 # Relato do projeto
 
-## Integrantes
-
-- [Preencher com os nomes dos integrantes do grupo, ate 4 pessoas.]
+## Integrantes DS3
+Leonardo velloso da silva
+Murillo Gomes de Almeida
+Nicolas do prado santiago
+Valter josé forster junior
 
 ## Tema
 
